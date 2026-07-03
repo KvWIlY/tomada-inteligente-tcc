@@ -6,12 +6,12 @@
 skills-lock.json
 specs/
 
-# Markdown na raiz: sobe só o README.md.
-# (ignora BRIEFING-DASHBOARD.md, ANALISE-CONFORMIDADE-MODELO.md, etc.)
+# Markdown na raiz: sobe só o README.md
 /*.md
 !/README.md
-# Documentação/notas do projeto (fluxo, TODOs)
+# Documentação/notas do projeto (fluxo, doc consolidada do TCC)
 docs/
+ok/
 
 # ─────────────────────────────────────────────────────────────
 # Segredos / ambiente local (sobe só os .example)
