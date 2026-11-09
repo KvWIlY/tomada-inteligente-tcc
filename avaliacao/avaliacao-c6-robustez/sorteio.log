@@ -1,0 +1,196 @@
+sorteio-s1-milp acima 32 maior 10 pico 1.4 neg alta 295 neg baixa 0 conflitos 49
+sorteio-s1-centralizado acima 1 maior 10 pico 1.203 neg alta 295 neg baixa 0 conflitos 49
+sorteio-s1-regra acima 1749 maior 1260 pico 1.794 neg alta 0 neg baixa 0 conflitos 49
+sorteio-s1-prioridade acima 47 maior 20 pico 1.4 neg alta 81 neg baixa 212 conflitos 49
+sorteio-s2-milp acima 32 maior 10 pico 1.557 neg alta 329 neg baixa 0 conflitos 48
+sorteio-s2-centralizado acima 1 maior 10 pico 1.557 neg alta 329 neg baixa 0 conflitos 48
+sorteio-s2-regra acima 1908 maior 1400 pico 1.794 neg alta 0 neg baixa 0 conflitos 48
+sorteio-s2-prioridade acima 47 maior 10 pico 1.557 neg alta 85 neg baixa 244 conflitos 48
+sorteio-s3-milp acima 33 maior 10 pico 1.4 neg alta 317 neg baixa 0 conflitos 54
+sorteio-s3-centralizado acima 1 maior 10 pico 1.242 neg alta 318 neg baixa 0 conflitos 54
+sorteio-s3-regra acima 1888 maior 1440 pico 1.794 neg alta 0 neg baixa 0 conflitos 54
+sorteio-s3-prioridade acima 47 maior 20 pico 1.4 neg alta 69 neg baixa 249 conflitos 54
+sorteio-s4-milp acima 31 maior 10 pico 1.4 neg alta 329 neg baixa 0 conflitos 53
+sorteio-s4-centralizado acima 0 maior 0 pico 0.0 neg alta 329 neg baixa 0 conflitos 53
+sorteio-s4-regra acima 1936 maior 1300 pico 1.794 neg alta 0 neg baixa 0 conflitos 53
+sorteio-s4-prioridade acima 46 maior 10 pico 1.4 neg alta 76 neg baixa 253 conflitos 53
+sorteio-s5-milp acima 33 maior 10 pico 1.4 neg alta 342 neg baixa 0 conflitos 52
+sorteio-s5-centralizado acima 0 maior 0 pico 0.0 neg alta 342 neg baixa 0 conflitos 52
+sorteio-s5-regra acima 2038 maior 1400 pico 1.794 neg alta 0 neg baixa 0 conflitos 52
+sorteio-s5-prioridade acima 47 maior 10 pico 1.4 neg alta 79 neg baixa 264 conflitos 52
+sorteio-s6-milp acima 26 maior 10 pico 1.558 neg alta 366 neg baixa 0 conflitos 46
+sorteio-s6-centralizado acima 1 maior 10 pico 1.558 neg alta 366 neg baixa 0 conflitos 46
+sorteio-s6-regra acima 2154 maior 1480 pico 1.794 neg alta 0 neg baixa 0 conflitos 46
+sorteio-s6-prioridade acima 49 maior 20 pico 1.558 neg alta 73 neg baixa 293 conflitos 46
+sorteio-s7-milp acima 25 maior 10 pico 1.4 neg alta 311 neg baixa 0 conflitos 46
+sorteio-s7-centralizado acima 1 maior 10 pico 1.006 neg alta 310 neg baixa 0 conflitos 46
+sorteio-s7-regra acima 1841 maior 1470 pico 1.794 neg alta 0 neg baixa 0 conflitos 46
+sorteio-s7-prioridade acima 44 maior 20 pico 1.557 neg alta 79 neg baixa 231 conflitos 46
+sorteio-s8-milp acima 32 maior 10 pico 1.4 neg alta 358 neg baixa 0 conflitos 48
+sorteio-s8-centralizado acima 1 maior 10 pico 1.006 neg alta 359 neg baixa 0 conflitos 48
+sorteio-s8-regra acima 2133 maior 1410 pico 1.794 neg alta 0 neg baixa 0 conflitos 48
+sorteio-s8-prioridade acima 40 maior 10 pico 1.4 neg alta 70 neg baixa 289 conflitos 48
+sorteio-s9-milp acima 38 maior 20 pico 1.4 neg alta 277 neg baixa 0 conflitos 53
+sorteio-s9-centralizado acima 0 maior 0 pico 0.0 neg alta 279 neg baixa 0 conflitos 53
+sorteio-s9-regra acima 1633 maior 1250 pico 1.794 neg alta 0 neg baixa 0 conflitos 53
+sorteio-s9-prioridade acima 44 maior 10 pico 1.4 neg alta 84 neg baixa 195 conflitos 53
+sorteio-s10-milp acima 30 maior 10 pico 1.4 neg alta 366 neg baixa 0 conflitos 51
+sorteio-s10-centralizado acima 1 maior 10 pico 1.006 neg alta 366 neg baixa 0 conflitos 51
+sorteio-s10-regra acima 2192 maior 1400 pico 1.794 neg alta 0 neg baixa 0 conflitos 51
+sorteio-s10-prioridade acima 48 maior 20 pico 1.4 neg alta 60 neg baixa 306 conflitos 51
+sorteio-s11-milp acima 26 maior 10 pico 1.4 neg alta 329 neg baixa 0 conflitos 48
+sorteio-s11-centralizado acima 0 maior 0 pico 0.0 neg alta 328 neg baixa 0 conflitos 48
+sorteio-s11-regra acima 1914 maior 1410 pico 1.794 neg alta 0 neg baixa 0 conflitos 48
+sorteio-s11-prioridade acima 47 maior 10 pico 1.4 neg alta 66 neg baixa 262 conflitos 48
+sorteio-s12-milp acima 27 maior 10 pico 1.4 neg alta 275 neg baixa 0 conflitos 50
+sorteio-s12-centralizado acima 0 maior 0 pico 0.0 neg alta 274 neg baixa 0 conflitos 50
+sorteio-s12-regra acima 1629 maior 1120 pico 1.794 neg alta 0 neg baixa 0 conflitos 50
+sorteio-s12-prioridade acima 45 maior 10 pico 1.4 neg alta 71 neg baixa 203 conflitos 50
+sorteio-s13-milp acima 28 maior 10 pico 1.4 neg alta 351 neg baixa 0 conflitos 50
+sorteio-s13-centralizado acima 1 maior 10 pico 1.242 neg alta 350 neg baixa 0 conflitos 50
+sorteio-s13-regra acima 2080 maior 1480 pico 1.794 neg alta 0 neg baixa 0 conflitos 50
+sorteio-s13-prioridade acima 46 maior 20 pico 1.4 neg alta 73 neg baixa 276 conflitos 50
+sorteio-s14-milp acima 31 maior 10 pico 1.4 neg alta 256 neg baixa 0 conflitos 50
+sorteio-s14-centralizado acima 0 maior 0 pico 0.0 neg alta 255 neg baixa 0 conflitos 50
+sorteio-s14-regra acima 1498 maior 1500 pico 1.794 neg alta 0 neg baixa 0 conflitos 50
+sorteio-s14-prioridade acima 46 maior 10 pico 1.4 neg alta 71 neg baixa 182 conflitos 50
+sorteio-s15-milp acima 26 maior 10 pico 1.4 neg alta 326 neg baixa 0 conflitos 44
+sorteio-s15-centralizado acima 1 maior 10 pico 1.006 neg alta 326 neg baixa 0 conflitos 44
+sorteio-s15-regra acima 1917 maior 1450 pico 1.794 neg alta 0 neg baixa 0 conflitos 44
+sorteio-s15-prioridade acima 40 maior 20 pico 1.4 neg alta 73 neg baixa 253 conflitos 44
+sorteio-s16-milp acima 33 maior 10 pico 1.4 neg alta 354 neg baixa 0 conflitos 53
+sorteio-s16-centralizado acima 1 maior 10 pico 1.203 neg alta 354 neg baixa 0 conflitos 53
+sorteio-s16-regra acima 2085 maior 1480 pico 1.794 neg alta 0 neg baixa 0 conflitos 53
+sorteio-s16-prioridade acima 50 maior 20 pico 1.4 neg alta 89 neg baixa 264 conflitos 53
+sorteio-s17-milp acima 32 maior 10 pico 1.4 neg alta 445 neg baixa 0 conflitos 58
+sorteio-s17-centralizado acima 1 maior 10 pico 1.007 neg alta 445 neg baixa 0 conflitos 58
+sorteio-s17-regra acima 2622 maior 1420 pico 1.794 neg alta 0 neg baixa 0 conflitos 58
+sorteio-s17-prioridade acima 47 maior 20 pico 1.4 neg alta 78 neg baixa 368 conflitos 58
+sorteio-s18-milp acima 37 maior 10 pico 1.4 neg alta 297 neg baixa 0 conflitos 52
+sorteio-s18-centralizado acima 2 maior 10 pico 1.242 neg alta 296 neg baixa 0 conflitos 52
+sorteio-s18-regra acima 1781 maior 1310 pico 1.558 neg alta 0 neg baixa 0 conflitos 52
+sorteio-s18-prioridade acima 49 maior 20 pico 1.4 neg alta 88 neg baixa 208 conflitos 52
+sorteio-s19-milp acima 26 maior 10 pico 1.4 neg alta 298 neg baixa 0 conflitos 48
+sorteio-s19-centralizado acima 1 maior 10 pico 1.006 neg alta 298 neg baixa 0 conflitos 48
+sorteio-s19-regra acima 1765 maior 1560 pico 1.794 neg alta 0 neg baixa 0 conflitos 48
+sorteio-s19-prioridade acima 43 maior 20 pico 1.4 neg alta 59 neg baixa 238 conflitos 48
+sorteio-s20-milp acima 25 maior 10 pico 1.243 neg alta 363 neg baixa 0 conflitos 46
+sorteio-s20-centralizado acima 0 maior 0 pico 0.0 neg alta 363 neg baixa 0 conflitos 46
+sorteio-s20-regra acima 2149 maior 1370 pico 1.794 neg alta 0 neg baixa 0 conflitos 46
+sorteio-s20-prioridade acima 41 maior 10 pico 1.4 neg alta 76 neg baixa 288 conflitos 46
+sorteio-s21-milp acima 24 maior 10 pico 1.4 neg alta 344 neg baixa 0 conflitos 49
+sorteio-s21-centralizado acima 0 maior 0 pico 0.0 neg alta 342 neg baixa 0 conflitos 49
+sorteio-s21-regra acima 2044 maior 1370 pico 1.794 neg alta 0 neg baixa 0 conflitos 49
+sorteio-s21-prioridade acima 44 maior 10 pico 1.4 neg alta 61 neg baixa 280 conflitos 49
+sorteio-s22-milp acima 26 maior 10 pico 1.4 neg alta 348 neg baixa 0 conflitos 45
+sorteio-s22-centralizado acima 1 maior 10 pico 1.242 neg alta 347 neg baixa 0 conflitos 45
+sorteio-s22-regra acima 2021 maior 1390 pico 1.794 neg alta 0 neg baixa 0 conflitos 45
+sorteio-s22-prioridade acima 46 maior 10 pico 1.4 neg alta 75 neg baixa 270 conflitos 45
+sorteio-s23-milp acima 24 maior 10 pico 1.4 neg alta 378 neg baixa 0 conflitos 51
+sorteio-s23-centralizado acima 0 maior 0 pico 0.0 neg alta 377 neg baixa 0 conflitos 51
+sorteio-s23-regra acima 2214 maior 1510 pico 1.794 neg alta 0 neg baixa 0 conflitos 51
+sorteio-s23-prioridade acima 49 maior 10 pico 1.4 neg alta 70 neg baixa 307 conflitos 51
+sorteio-s24-milp acima 24 maior 10 pico 1.4 neg alta 292 neg baixa 0 conflitos 47
+sorteio-s24-centralizado acima 1 maior 10 pico 1.242 neg alta 290 neg baixa 0 conflitos 47
+sorteio-s24-regra acima 1718 maior 1370 pico 1.794 neg alta 0 neg baixa 0 conflitos 47
+sorteio-s24-prioridade acima 45 maior 20 pico 1.4 neg alta 74 neg baixa 214 conflitos 47
+sorteio-s25-milp acima 24 maior 10 pico 1.4 neg alta 277 neg baixa 0 conflitos 43
+sorteio-s25-centralizado acima 0 maior 0 pico 0.0 neg alta 276 neg baixa 0 conflitos 43
+sorteio-s25-regra acima 1646 maior 1340 pico 1.794 neg alta 0 neg baixa 0 conflitos 43
+sorteio-s25-prioridade acima 38 maior 10 pico 1.4 neg alta 64 neg baixa 212 conflitos 43
+sorteio-s26-milp acima 22 maior 10 pico 1.4 neg alta 274 neg baixa 0 conflitos 42
+sorteio-s26-centralizado acima 0 maior 0 pico 0.0 neg alta 273 neg baixa 0 conflitos 42
+sorteio-s26-regra acima 1625 maior 1280 pico 1.794 neg alta 0 neg baixa 0 conflitos 42
+sorteio-s26-prioridade acima 38 maior 10 pico 1.4 neg alta 57 neg baixa 215 conflitos 42
+sorteio-s27-milp acima 25 maior 10 pico 1.242 neg alta 307 neg baixa 0 conflitos 52
+sorteio-s27-centralizado acima 1 maior 10 pico 1.006 neg alta 306 neg baixa 0 conflitos 52
+sorteio-s27-regra acima 1809 maior 1020 pico 1.794 neg alta 0 neg baixa 0 conflitos 52
+sorteio-s27-prioridade acima 45 maior 20 pico 1.243 neg alta 62 neg baixa 244 conflitos 52
+sorteio-s28-milp acima 21 maior 10 pico 1.4 neg alta 380 neg baixa 0 conflitos 50
+sorteio-s28-centralizado acima 1 maior 10 pico 1.006 neg alta 378 neg baixa 0 conflitos 50
+sorteio-s28-regra acima 2232 maior 1270 pico 1.794 neg alta 0 neg baixa 0 conflitos 50
+sorteio-s28-prioridade acima 47 maior 20 pico 1.4 neg alta 62 neg baixa 315 conflitos 50
+sorteio-s29-milp acima 30 maior 10 pico 1.4 neg alta 293 neg baixa 0 conflitos 47
+sorteio-s29-centralizado acima 0 maior 0 pico 0.0 neg alta 294 neg baixa 0 conflitos 47
+sorteio-s29-regra acima 1735 maior 1270 pico 1.794 neg alta 0 neg baixa 0 conflitos 47
+sorteio-s29-prioridade acima 41 maior 10 pico 1.4 neg alta 65 neg baixa 229 conflitos 47
+sorteio-s30-milp acima 26 maior 10 pico 1.4 neg alta 348 neg baixa 0 conflitos 52
+sorteio-s30-centralizado acima 0 maior 0 pico 0.0 neg alta 347 neg baixa 0 conflitos 52
+sorteio-s30-regra acima 2054 maior 1450 pico 1.794 neg alta 0 neg baixa 0 conflitos 52
+sorteio-s30-prioridade acima 51 maior 10 pico 1.4 neg alta 66 neg baixa 279 conflitos 52
+{'grupo': 'ref', 'decisao': 'milp', 'digest': '855481eb91ab', 'conflitos_base': '90', 'passos_base': '4680', 'passos_acima': '32', 'episodios': '32', 'maior_s': '10', 'pico_in': '1.242', 'neg_min_alta': '870', 'neg_usos_alta': '88', 'neg_min_baixa': '0', 'neg_usos_baixa': '0', 'afetados': '120', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+{'grupo': 'ref', 'decisao': 'centralizado', 'digest': 'ab73707aac78', 'conflitos_base': '90', 'passos_base': '4680', 'passos_acima': '2', 'episodios': '2', 'maior_s': '10', 'pico_in': '1.242', 'neg_min_alta': '870', 'neg_usos_alta': '88', 'neg_min_baixa': '0', 'neg_usos_baixa': '0', 'afetados': '120', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+{'grupo': 'ref', 'decisao': 'regra', 'digest': '1702b065f4c1', 'conflitos_base': '90', 'passos_base': '4680', 'passos_acima': '4680', 'episodios': '90', 'maior_s': '1200', 'pico_in': '1.794', 'neg_min_alta': '0', 'neg_usos_alta': '0', 'neg_min_baixa': '0', 'neg_usos_baixa': '0', 'afetados': '0', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+{'grupo': 'ref', 'decisao': 'prioridade', 'digest': '199e4fd744e0', 'conflitos_base': '90', 'passos_base': '4680', 'passos_acima': '122', 'episodios': '120', 'maior_s': '20', 'pico_in': '1.4', 'neg_min_alta': '180', 'neg_usos_alta': '0', 'neg_min_baixa': '685', 'neg_usos_baixa': '0', 'afetados': '120', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+{'grupo': 'retry', 'decisao': 'milp', 'digest': '4039ef6fcc10', 'conflitos_base': '0', 'passos_base': '0', 'passos_acima': '0', 'episodios': '0', 'maior_s': '0', 'pico_in': '0.0', 'neg_min_alta': '10', 'neg_usos_alta': '0', 'neg_min_baixa': '0', 'neg_usos_baixa': '0', 'afetados': '59', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+{'grupo': 'retry', 'decisao': 'centralizado', 'digest': 'c167b829644d', 'conflitos_base': '0', 'passos_base': '0', 'passos_acima': '0', 'episodios': '0', 'maior_s': '0', 'pico_in': '0.0', 'neg_min_alta': '0', 'neg_usos_alta': '0', 'neg_min_baixa': '0', 'neg_usos_baixa': '0', 'afetados': '0', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+{'grupo': 'retry', 'decisao': 'regra', 'digest': '3dfc0d2a64b8', 'conflitos_base': '0', 'passos_base': '0', 'passos_acima': '0', 'episodios': '0', 'maior_s': '0', 'pico_in': '0.0', 'neg_min_alta': '0', 'neg_usos_alta': '0', 'neg_min_baixa': '0', 'neg_usos_baixa': '0', 'afetados': '0', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+{'grupo': 'retry', 'decisao': 'prioridade', 'digest': 'c9af4cd87f7d', 'conflitos_base': '0', 'passos_base': '0', 'passos_acima': '0', 'episodios': '0', 'maior_s': '0', 'pico_in': '0.0', 'neg_min_alta': '0', 'neg_usos_alta': '0', 'neg_min_baixa': '0', 'neg_usos_baixa': '0', 'afetados': '0', 'usos': '271', 'critica_off': '0', 'botoes_dia': '9.03'}
+
+sorteio milp (30 sementes)
+  conflitos_base  media     49.23 IC95 +-   1.33  min     42.00  max     58.00
+  passos_base     media   1933.67 IC95 +-  89.94  min   1498.00  max   2622.00
+  passos_acima    media     28.30 IC95 +-   1.62  min     21.00  max     38.00
+  episodios       media     28.27 IC95 +-   1.59  min     21.00  max     37.00
+  maior_s         media     10.33 IC95 +-   0.68  min     10.00  max     20.00
+  pico_in         media      1.40 IC95 +-   0.02  min      1.24  max      1.56
+  neg_min_alta    media    327.50 IC95 +-  15.32  min    256.00  max    445.00
+  neg_usos_alta   media     11.17 IC95 +-   1.19  min      5.00  max     17.00
+  neg_min_baixa   media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  neg_usos_baixa  media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  afetados        media     49.20 IC95 +-   1.38  min     41.00  max     58.00
+  usos            media    271.00 IC95 +-   0.00  min    271.00  max    271.00
+  critica_off     media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  botoes_dia      media      9.09 IC95 +-   0.01  min      9.03  max      9.20
+
+sorteio centralizado (30 sementes)
+  conflitos_base  media     49.23 IC95 +-   1.33  min     42.00  max     58.00
+  passos_base     media   1933.67 IC95 +-  89.94  min   1498.00  max   2622.00
+  passos_acima    media      0.60 IC95 +-   0.21  min      0.00  max      2.00
+  episodios       media      0.60 IC95 +-   0.21  min      0.00  max      2.00
+  maior_s         media      5.67 IC95 +-   1.88  min      0.00  max     10.00
+  pico_in         media      0.66 IC95 +-   0.22  min      0.00  max      1.56
+  neg_min_alta    media    327.07 IC95 +-  15.32  min    255.00  max    445.00
+  neg_usos_alta   media     10.97 IC95 +-   1.18  min      5.00  max     17.00
+  neg_min_baixa   media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  neg_usos_baixa  media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  afetados        media     49.00 IC95 +-   1.38  min     41.00  max     58.00
+  usos            media    271.00 IC95 +-   0.00  min    271.00  max    271.00
+  critica_off     media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  botoes_dia      media      9.09 IC95 +-   0.01  min      9.03  max      9.20
+
+sorteio regra (30 sementes)
+  conflitos_base  media     49.23 IC95 +-   1.33  min     42.00  max     58.00
+  passos_base     media   1933.67 IC95 +-  89.94  min   1498.00  max   2622.00
+  passos_acima    media   1933.67 IC95 +-  89.94  min   1498.00  max   2622.00
+  episodios       media     49.23 IC95 +-   1.33  min     42.00  max     58.00
+  maior_s         media   1372.67 IC95 +-  43.53  min   1020.00  max   1560.00
+  pico_in         media      1.79 IC95 +-   0.02  min      1.56  max      1.79
+  neg_min_alta    media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  neg_usos_alta   media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  neg_min_baixa   media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  neg_usos_baixa  media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  afetados        media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  usos            media    271.00 IC95 +-   0.00  min    271.00  max    271.00
+  critica_off     media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  botoes_dia      media      9.03 IC95 +-   0.00  min      9.03  max      9.03
+
+sorteio prioridade (30 sementes)
+  conflitos_base  media     49.23 IC95 +-   1.33  min     42.00  max     58.00
+  passos_base     media   1933.67 IC95 +-  89.94  min   1498.00  max   2622.00
+  passos_acima    media     45.23 IC95 +-   1.27  min     38.00  max     51.00
+  episodios       media     44.70 IC95 +-   1.22  min     38.00  max     51.00
+  maior_s         media     14.67 IC95 +-   1.89  min     10.00  max     20.00
+  pico_in         media      1.41 IC95 +-   0.02  min      1.24  max      1.56
+  neg_min_alta    media     71.87 IC95 +-   3.24  min     57.00  max     89.00
+  neg_usos_alta   media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  neg_min_baixa   media    254.77 IC95 +-  15.52  min    182.00  max    368.00
+  neg_usos_baixa  media      0.03 IC95 +-   0.07  min      0.00  max      1.00
+  afetados        media     52.73 IC95 +-   1.40  min     43.00  max     61.00
+  usos            media    271.00 IC95 +-   0.00  min    271.00  max    271.00
+  critica_off     media      0.00 IC95 +-   0.00  min      0.00  max      0.00
+  botoes_dia      media      9.30 IC95 +-   0.03  min      9.20  max      9.43
+
+milp < regra em passos acima: 30 de 30 sementes
+milp <= prioridade em passos acima: 30 de 30 sementes
+milp mesmo uso negado do centralizado: 11 de 30 sementes

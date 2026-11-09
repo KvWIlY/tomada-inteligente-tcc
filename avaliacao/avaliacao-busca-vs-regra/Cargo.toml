@@ -1,0 +1,14 @@
+# Compara a busca exata do firmware com a regra de prioridade do simulador em instancias sorteadas.
+# Fora dos workspaces do repositorio: nao muda o firmware nem o simulador.
+[workspace]
+
+[package]
+name = "busca-vs-regra"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[profile.release]
+opt-level = 3

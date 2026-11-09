@@ -19,7 +19,9 @@ baixar o trecho de cada casa e faz a conversão.
 
 **Exceção:** as 150 bases da análise de rotinas (5 grupos de cenários, 30 sementes) ocupam cerca de
 1,5 GB e não estão aqui. `avaliacao-busca-exata/sorteio/sorteio.py` gera cada uma pela sua semente,
-roda o caso e apaga a base; `sorteio/resultados.csv` guarda o resultado das 150 execuções.
+roda o caso e apaga a base; `sorteio/resultados.csv` guarda o resultado das 150 execuções. As 30 bases
+das rotinas sorteadas do Cenário 6 também não estão aqui: `avaliacao-c6-robustez/robustez.py` as refaz
+pela semente e `resultados.csv` guarda cada execução.
 
 ## O que não está aqui
 
@@ -38,6 +40,8 @@ roda o caso e apaga a base; `sorteio/resultados.csv` guarda o resultado das 150 
 | `avaliacao-perda/` | Perda de pacotes e tomadas ausentes; `gerar.py` cria os casos |
 | `avaliacao-refit/` | Execução sobre seis residências da base REFIT |
 | `avaliacao-revisao-3110/` | Tomadas surdas no Cenário 6 e espera de aparelhos antigos |
+| `avaliacao-c6-robustez/` | Cenário 6 com 30 rotinas sorteadas e com o morador que tenta de novo |
+| `avaliacao-busca-vs-regra/` | Busca exata contra regra de prioridade em decisões sorteadas; ver o `README.md` da pasta |
 | `reverificacao-2026-10-29/` | `rodar.sh` repete os experimentos até aquela data e `figuras/graficos.py` gera os gráficos |
 | `parecer-revisor-2026-10-22/06-espnow-3-placas/` | Teste de coordenação com três placas ESP32 e seriais registradas |
 | `revisao-orientador-2026-10-26/` | `saldo-medido.py`, que calcula o saldo líquido |

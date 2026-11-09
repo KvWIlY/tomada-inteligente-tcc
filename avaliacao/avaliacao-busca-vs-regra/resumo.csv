@@ -1,0 +1,4 @@
+pesos,instancias,difere_pct,exata_corta_menos_pct,regra_corta_menos_pct,cortes_exata,cortes_regra,uso_mantido_exata_w,uso_mantido_regra_w,inversao_exata_pct,inversao_regra_pct,criticas_cortadas_exata,criticas_cortadas_regra
+padrao_10,147936,0.17,0.17,0.00,1.151,1.153,2391.1,2388.6,0.00,0.00,0,0
+c6_3_e_10,147907,25.27,2.15,0.00,1.150,1.175,2391.2,2487.0,36.07,12.20,0,0
+watts_300_1500_3000,147820,6.95,2.90,0.00,1.150,1.185,2481.4,2527.5,25.22,19.64,0,0
