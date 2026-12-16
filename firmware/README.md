@@ -49,7 +49,7 @@ então um IP de backend que mudou no DHCP se corrige pelo portal, sem recompilar
 |---|---|---|
 | Tensão (ZMPT101B) | **32** | ADC1, atenuação `DB_12` (~0-3,1 V) |
 | Corrente (SCT-013 20A/1V) | **35** | ADC1, atenuação `DB_12` |
-| Relé | **26** | **Opção A**: `LOW` = aberto (OFF), `HIGH` = fechado (STD/ON). Inicia `LOW` |
+| Relé | **26** | **Opção A**, módulo **ativo em baixo**: `HIGH` = aberto (OFF), `LOW` = fechado (STD/ON). Inicia `HIGH` (aberto) |
 | Botão BOOT | **0** | Pull-up interno. Abre a janela de **pareamento** de 60 s |
 | Botão "usar agora" | **27** | Pull-up interno. **Religa** por 30 min o que o MILP cortou |
 
@@ -266,9 +266,10 @@ Compilam com `cargo build --example <nome>` e gravam com
 `cargo build`, sem *warnings*. **Não há testes de unidade.** O modelo é conferido no host pelo
 `verificar` do simulador (invariantes, determinismo e regressões plantadas). Em placa, falta:
 
-- calibrar os sensores e ensaiar a tomada com aparelhos reais;
-- medir o tempo da busca exata e a memória com Wi-Fi e ESP-NOW ativos (os números antigos do
-  `bancada.rs` são do B&B, que saiu);
+- calibrar os sensores contra um medidor de referência (o ensaio com ventilador e monitor foi
+  feito com os fatores nominais);
+- medir o tempo da busca exata e a memória com Wi-Fi e ESP-NOW ativos: a medição do
+  `bancada.rs` (máximo de 37 ms até 13 tomadas) rodou com o rádio sem roteador;
 - testar o ESP-NOW em cômodos diferentes, com roteador e *modem-sleep*. O teste com três placas
   lado a lado, sem roteador, foi feito com a versão anterior do protocolo;
 - o pareamento local e o modo sem nuvem nunca rodaram em placa.

@@ -17,6 +17,13 @@ Três estados por tomada: **OFF** (relé aberto), **STD** (energizada, em espera
 | [`frontend/`](frontend/README.md) | Vite + TypeScript + Tailwind 4 + Basecoat UI, sem framework: o *dashboard* do morador | navegador | [README](frontend/README.md) |
 | `simulador/` | CLI que roda o modelo **do firmware** no PC sobre uma base de consumo em CSV, compilando os mesmos arquivos de `firmware/src/solver/` | host | seção [Simulador](#simulador) |
 
+Fora deles, sem build próprio:
+
+- [`avaliacao/`](avaliacao/README.md): casos, bases, scripts e resultados dos experimentos do TCC.
+- `hardware/`: caixa do protótipo em OpenSCAD (`caixa.scad`), com base e tampa já exportadas em
+  STL. As medidas internas ficam no topo do arquivo; confira com os módulos na mão antes de
+  imprimir.
+
 Cada projeto se compila de dentro da própria pasta, porque são duas toolchains:
 
 - **`cd firmware && cargo build`**: o alvo Xtensa está em `firmware/.cargo/config.toml`. Da raiz,
@@ -193,19 +200,35 @@ Os casos, scripts e resultados dos experimentos do artigo estão em [`avaliacao/
 
 ## Estado
 
-O que está pronto e verificado por compilação: firmware para Xtensa, backend contra o MySQL,
-*dashboard* e simulador. O modelo foi avaliado no simulador em seis cenários residenciais e em
-seis residências da base pública REFIT, e a coordenação por ESP-NOW foi testada em três placas,
-lado a lado e sem roteador.
+Trabalho de conclusão de curso **defendido e aprovado**, com o título *"Coordenação Distribuída do
+Limite de Potência e Corte do Consumo em Espera em Tomadas Inteligentes com ESP32"*.
 
-**Em aberto:**
+**Feito:**
 
-- **Bancada com aparelhos reais**: o protótipo ainda não mediu nem cortou um aparelho real. Os
-  fatores de calibração de tensão e corrente são provisórios e só fecham contra um medidor de
-  referência.
-- **Consumo da própria tomada**: estimado pelas folhas de dados; falta medir.
-- **Tempo de decisão e memória no ESP32**: a busca exata ainda não foi medida na placa.
+- **Compilação** do firmware para Xtensa, do backend contra o MySQL, do *dashboard* e do
+  simulador.
+- **Modelo avaliado no simulador** em seis cenários residenciais e em seis residências da base
+  pública REFIT, com comparação contra regra fixa, regra de prioridade e decisão centralizada.
+- **Coordenação por ESP-NOW** testada em três placas, lado a lado e sem roteador.
+- **Tempo de decisão no ESP32** (`firmware/examples/bancada.rs`, 160 MHz, 1.000 decisões por
+  configuração): no máximo 37 ms com até 13 tomadas, 883 ms com 20 e 955 ms com 30, todos abaixo
+  do ciclo de 10 s.
+- **Ensaio de bancada** com ventilador e monitor: a tomada mediu, cortou e religou os aparelhos.
+  O ensaio mostrou que o módulo de relé usado é **ativo em baixo** (`atuador.rs` abre com `HIGH`
+  e fecha com `LOW`); um módulo ativo em alto exige inverter de novo.
+
+**Limitações conhecidas:**
+
+- **Sensores sem calibração**: os fatores de tensão e corrente são os nominais, sem medidor de
+  referência, então os watts são aproximados. O piso de ruído do SCT-013 fica em 0-2 W sem carga,
+  e uma leitura de *standby* cai dentro dele.
+- **Limiar de uso**: um aparelho que consome menos que o limiar em uso (o monitor do ensaio, com
+  6-8 W, contra 15 W) é tratado como ocioso e cortado durante o uso.
+- **Consumo da própria tomada**: estimado pelas folhas de dados, sem medição.
+- **Firmware completo na placa**: o tempo de decisão foi medido com o rádio sem roteador; com
+  Wi-Fi conectado e o rádio em *modem-sleep*, não.
 - **ESP-NOW dentro de casa**: falta o teste com as placas em cômodos diferentes, ligadas ao
-  roteador e com o rádio em *modem-sleep*.
+  roteador.
+- **Modo sem nuvem e pareamento local**: nunca rodaram em placa.
 - **Testes automatizados**: não há suíte de testes; além da compilação, só o `verificar` do
   simulador confere o modelo sobre casos declarados.
