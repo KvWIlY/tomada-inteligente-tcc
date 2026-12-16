@@ -1,0 +1,14 @@
+# Confere a busca exata do firmware contra a enumeracao de todas as 3^n atribuicoes de estados.
+# Fora dos workspaces do repositorio: nao muda o firmware nem o simulador.
+[workspace]
+
+[package]
+name = "busca-vs-forca-bruta"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[profile.release]
+opt-level = 3

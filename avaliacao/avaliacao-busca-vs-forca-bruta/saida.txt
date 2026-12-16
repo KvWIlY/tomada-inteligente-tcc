@@ -1,0 +1,16 @@
+n=2: 500 instancias, 417 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=3: 500 instancias, 405 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=4: 500 instancias, 416 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=5: 500 instancias, 399 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=6: 500 instancias, 416 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=7: 500 instancias, 422 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=8: 500 instancias, 414 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=9: 500 instancias, 414 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=10: 200 instancias, 163 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=11: 200 instancias, 173 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=12: 200 instancias, 173 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=13: 100 instancias, 86 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=14: 50 instancias, 39 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=15: 30 instancias, 28 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 0.000e0
+n=16: 30 instancias, 30 com teto ativo | Z diferente 0 | inviavel 0 | Z inconsistente 0 | maior diferenca relativa 1.551e-16
+TOTAL: 4810 instancias (3995 com teto ativo), 2288736990 atribuicoes enumeradas, 0 falhas
