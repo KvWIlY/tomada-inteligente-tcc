@@ -41,9 +41,10 @@ function lerSessao(): SessaoGravada | null {
     const cru = localStorage.getItem(CHAVE_SESSAO);
     if (!cru) return null;
     const s = JSON.parse(cru) as SessaoGravada;
-    // Token expirado nao serve para nada: trata como deslogado.
+    // Token expirado nao serve para nada: trata como deslogado E avisa os ouvintes,
+    // senao a tela segue "logada" e toda acao falha sem chegar ao servidor.
     if (!s.jwt || s.jwtExp * 1000 <= Date.now()) {
-      localStorage.removeItem(CHAVE_SESSAO);
+      gravarSessao(null);
       return null;
     }
     return s;

@@ -35,7 +35,7 @@ function tcard(t: Tomada, medicoes: Medicao[]): string {
   return `
     <button type="button" class="card gap-4 py-5 text-left transition hover:-translate-y-[3px] hover:shadow-lg${on ? '' : ' opacity-70'}" data-id="${t.id}">
       <header>
-        <div class="flex items-center gap-3">
+        <div class="flex min-w-0 items-center gap-3">
           <span class="grid size-9 shrink-0 place-items-center rounded-[11px] ${t.estado === 'ON' ? 'bg-green-bg text-green-deep' : 'bg-lav text-ink-soft'}">${applianceIcon(t, 19)}</span>
           <span class="min-w-0 flex-1 truncate text-[15px] leading-tight font-medium">${escapeHtml(t.nome)}</span>
           ${badge(t.estado)}

@@ -65,6 +65,7 @@ let detailSeg: '24h' | '7d' = '24h';
 let medicoes7d: Medicao[] = [];
 let cfgDraftId: string | null = null;
 let draftCritical = false;
+let draftSchedule: boolean[] = [];
 let savingConfig = false;
 
 // Auth (tela de login)
@@ -88,12 +89,13 @@ function ensureDraft(t: Tomada): void {
   if (cfgDraftId !== t.id) {
     cfgDraftId = t.id;
     draftCritical = t.config.is_critical;
+    draftSchedule = [...t.config.schedule];
     detailSeg = '24h';
     medicoes7d = [];
   }
 }
 function draftDirty(t: Tomada): boolean {
-  return draftCritical !== t.config.is_critical;
+  return draftCritical !== t.config.is_critical || draftSchedule.some((ok, h) => ok !== t.config.schedule[h]);
 }
 
 // === Carga de dados reais de uma residência ===
@@ -329,10 +331,7 @@ async function saveConfig(t: Tomada): Promise<void> {
   savingConfig = true;
   store.set({});
   const novaVersao = t.config_version + 1;
-  // `schedule` entra pelo espalhamento da config VIGENTE e sai igual (FR-011): a
-  // tela que o editava morreu na 007, e o campo permanece intacto no contrato por
-  // FR-009b/FR-010a.
-  const novaConfig: Config = { ...t.config, is_critical: draftCritical };
+  const novaConfig: Config = { ...t.config, is_critical: draftCritical, schedule: [...draftSchedule] };
   try {
     if (api.hasBackend) await api.saveConfig(t.id, novaConfig, novaVersao);
     const cur = store.get();
@@ -829,11 +828,13 @@ store.subscribe((s) => {
     online,
     seg: detailSeg,
     draftCritical,
+    draftSchedule,
     dirty: draftDirty(tomada),
     saving: savingConfig,
     onComandoRele: (cmd) => onComandoRele(tomada, cmd),
     onChangeSeg: (sg) => void trocarJanela(tomada.id, sg),
     onToggleCritical: () => { draftCritical = !draftCritical; store.set({}); },
+    onToggleHour: (h) => { draftSchedule[h] = !draftSchedule[h]; store.set({}); },
     onSaveConfig: () => void saveConfig(tomada),
     onSavePMax: (w) => void savePMax(w),
     onRevogar: () => confirmarRevogacao(tomada),

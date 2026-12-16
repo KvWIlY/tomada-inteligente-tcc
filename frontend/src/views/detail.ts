@@ -3,16 +3,13 @@
 // =============================================
 //
 // Saiu daqui na feature 007 (FR-009, FR-009a):
-//   * o cartao "Agendamento Operacional" com as 24 horas pintaveis - o
-//     agendamento deixou de fazer parte do produto;
+//   * o cartao "Agendamento Operacional" com as 24 horas pintaveis. Voltou em
+//     2026-11-22 como a linha "Horário permitido" dos limites (R5, `schedule`);
 //   * o cartao "Probabilidade de Uso" - exibia `pi_historico`, que nada no
 //     sistema calculava. O campo saiu do codigo inteiro em 2026-09-14;
 //   * a funcao `build7d`, que colapsava 7 dias reais numa media por hora e
 //     multiplicava por um fator de variacao inventado. O seletor "7 dias"
 //     agora plota a serie que o backend devolve (FR-018).
-//
-// O campo `schedule` continua INTACTO no contrato e no banco (FR-009b,
-// FR-010a): saiu a tela, nao o dado.
 
 import { icon } from '../icons';
 import { energiaKWh, fatorPotenciaAgregado, fmt2, seriesFromMedicoes } from '../derive';
@@ -34,12 +31,15 @@ export interface DetailProps {
   online: boolean;
   seg: '24h' | '7d';
   draftCritical: boolean;
+  /** 24 posicoes, indice = hora local; `false` = ON nessa hora custa a multa da R5. */
+  draftSchedule: boolean[];
   dirty: boolean;
   saving: boolean;
   /** As tres intencoes do dono sobre o rele (ver `ComandoRele` em services/api). */
   onComandoRele: (cmd: 'auto' | 'usar_agora' | 'cortar') => void;
   onChangeSeg: (s: '24h' | '7d') => void;
   onToggleCritical: () => void;
+  onToggleHour: (h: number) => void;
   onSaveConfig: () => void;
   onSavePMax: (w: number) => void;
   /** UC26: desassocia o hardware e rotaciona a chave da casa (feature 005). */
@@ -204,6 +204,21 @@ export function renderDetail(el: HTMLElement, p: DetailProps): void {
                 ${toggle(p.draftCritical, 'id="critica" data-role="critical"', 'Marcar como tomada crítica')}
               </div>
 
+              <div class="border-b border-line-soft py-4">
+                <div class="text-[14.5px] font-bold">Horário permitido</div>
+                <p class="mt-0.5 max-w-[64ch] text-[12.5px] font-medium text-ink-faint">Horas em verde: o aparelho pode ficar em uso.
+                  Fora delas, o otimizador tende a desligá-lo. Vale para todos os dias e só atua depois que a tomada acerta o relógio pela internet.</p>
+                <div class="mt-3 grid grid-cols-8 gap-1.5 sm:grid-cols-12 lg:grid-cols-24" role="group" aria-label="Horas permitidas">
+                  ${p.draftSchedule
+                    .map(
+                      (ok, h) => `<button type="button" data-hour="${h}" aria-pressed="${ok}"
+                        title="${String(h).padStart(2, '0')}h: ${ok ? 'permitido' : 'fora do horário'}"
+                        class="tnum h-8 cursor-pointer rounded-md text-[11.5px] font-bold transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring ${ok ? 'bg-green text-primary-foreground hover:bg-green-deep' : 'bg-muted text-ink-faint hover:bg-line-soft'}">${h}</button>`,
+                    )
+                    .join('')}
+                </div>
+              </div>
+
               <div class="flex items-center justify-between gap-4 border-b border-line-soft py-4">
                 <div class="min-w-0 flex-1">
                   <div class="text-[14.5px] font-bold">Identidade do dispositivo</div>
@@ -246,6 +261,9 @@ export function renderDetail(el: HTMLElement, p: DetailProps): void {
     p.onComandoRele(auto ? 'auto' : ligada ? 'usar_agora' : 'cortar');
   });
   el.querySelector('[data-role="critical"]')?.addEventListener('change', () => p.onToggleCritical());
+  el.querySelectorAll<HTMLButtonElement>('[data-hour]').forEach((btn) =>
+    btn.addEventListener('click', () => p.onToggleHour(Number(btn.dataset.hour))),
+  );
   el.querySelector('[data-role="save"]')?.addEventListener('click', () => p.onSaveConfig());
   el.querySelector('[data-role="revogar"]')?.addEventListener('click', () => p.onRevogar());
 

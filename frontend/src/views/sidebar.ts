@@ -23,16 +23,22 @@ export interface SidebarProps {
   onAddDevice?: () => void;  // gera claim-code
 }
 
+// Abaixo de 10 W uma casa decimal: standby de 0,3 W nao pode virar "0 W".
+function watts(w: number): string {
+  const casas = w < 10 ? 1 : 0;
+  return `${w.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas })} W`;
+}
+
 export function renderSidebar(el: HTMLElement, p: SidebarProps): void {
   const navItems = p.tomadas
     .map((t) => {
       const active = t.id === p.selectedId;
-      const w = t.estado === 'OFF' ? '-' : `${Math.round(t.p_medida_atual)} W`;
+      const w = t.estado === 'OFF' ? '-' : watts(t.p_medida_atual);
       return `
         <li class="group">
           <button type="button" data-id="${t.id}" ${active ? 'data-active="true"' : ''}>
             ${applianceIcon(t)}<span>${escapeHtml(t.nome)}</span>
-            <small class="tnum ms-auto pe-6 text-xs font-bold text-ink-faint group-focus-within:invisible group-hover:invisible">${w}</small>
+            <small class="tnum ms-auto shrink-0 whitespace-nowrap pe-6 text-xs font-bold text-ink-faint group-focus-within:invisible group-hover:invisible">${w}</small>
           </button>
           <button type="button" data-edit="${t.id}" title="Renomear tomada" aria-label="Renomear ${escapeHtml(t.nome)}"
             class="btn absolute end-1 top-1/2 size-7 -translate-y-1/2 rounded-md p-0 text-ink-faint opacity-0 hover:bg-green-bg hover:text-green focus-visible:opacity-100 group-hover:opacity-100"
@@ -59,7 +65,7 @@ export function renderSidebar(el: HTMLElement, p: SidebarProps): void {
             <li>
               <button type="button" data-overview ${p.selectedId === null ? 'data-active="true"' : ''}>
                 ${icon('grid')}<span>Visão Geral</span>
-                <small class="tnum ms-auto text-xs font-bold text-ink-faint">${Math.round(p.total).toLocaleString('pt-BR')} W</small>
+                <small class="tnum ms-auto shrink-0 whitespace-nowrap text-xs font-bold text-ink-faint">${watts(p.total)}</small>
               </button>
             </li>
           </ul>
